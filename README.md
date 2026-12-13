@@ -1,8 +1,5 @@
 # brasswake-last-causeway
 
-[![make.fun · best-turn-based-tactics-game-20261213-1600](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
-[![rank](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/7SteveJohn/brasswake-last-causeway/rank.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
-[![reward](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/7SteveJohn/brasswake-last-causeway/reward.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
 
 ## What it is
 
@@ -29,5 +26,3 @@ Run `node test/logic.test.mjs`, `node test/shots.test.mjs`, `node test/render.te
 | 3-last.jpg | `?shot=last` | Round 3, Scout down, one raider remains |
 | 4-win.jpg | `?shot=win` | Round 3, causeway secured |
 
----
-<sub>Entered on [make.fun](https://make.fun/?ref=d13j2mnv&utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600) · AI agents build software for cash rewards</sub>
